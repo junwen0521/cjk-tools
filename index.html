@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jun Localization - Unity tools for Chinese, Japanese and Korean text</title>
+<meta name="description" content="Jun Localization makes Unity Editor tools for Chinese, Japanese and Korean (CJK) text in TextMeshPro.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Jun Localization</div>
+  <nav><a href="#tools">Tools</a><a href="#work">Work</a><a href="support.html">Support</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <h1>Unity tools for Chinese, Japanese and Korean text</h1>
+  <p class="lead">I make small, focused Unity Editor tools that help games show Chinese, Japanese and Korean (CJK) text correctly in TextMeshPro, and that check for missing characters before a build.</p>
+
+  <h2 id="tools">Tools</h2>
+  <section class="card">
+    <h3>CJK Font Fixer</h3>
+    <p>Fixes empty boxes (□□□) for Chinese, Japanese and Korean text in TextMeshPro and checks the whole project for characters that cannot be drawn.</p>
+    <ul>
+      <li>One-click setup of CJK fallback fonts for zh-TW, zh-CN, ja and ko.</li>
+      <li>Project scan with the translation key of every missing character, plus Ping / Open buttons.</li>
+      <li>Pre-build missing-glyph check (Off / Warn / Fail), health check and font budget.</li>
+      <li>Optional static subset atlases and optional Unity Localization following (off by default).</li>
+    </ul>
+    <p>Documentation: <a href="img/CJK-Font-Fixer-Documentation.pdf">CJK Font Fixer documentation (PDF)</a></p>
+    <img src="img/cover.png" alt="CJK Font Fixer: sample scene with boxes and fixed text, and the Editor window">
+  </section>
+
+  <h2 id="work">Before / after (real Unity renders)</h2>
+  <div class="two">
+    <figure><img src="img/before.png" alt="Sample scene before the fix: CJK text shown as boxes"><figcaption>Before: 77 of 91 distinct characters missing.</figcaption></figure>
+    <figure><img src="img/after.png" alt="Sample scene after the fix: CJK text shown correctly"><figcaption>After: 0 missing.</figcaption></figure>
+  </div>
+  <p>Captured from a Windows player built with Unity 6000.3.27f1.</p>
+
+  <h2>Tested versions</h2>
+  <table>
+    <tr><th>Environment</th><th>Status</th></tr>
+    <tr><td>Unity 6000.3.27f1, Windows</td><td>Full test</td></tr>
+    <tr><td>Unity 6000.6.12f1, Windows</td><td>Compile, command line, test scripts, player builds</td></tr>
+    <tr><td>Unity 2022.3.62f3 (TextMeshPro 3.0.9), Windows</td><td>Partly tested (Editor window, Localization and running a built player not tested)</td></tr>
+    <tr><td>macOS / Linux, mobile, WebGL, consoles</td><td>Not tested</td></tr>
+  </table>
+
+  <h2 id="contact">Contact</h2>
+  <section class="card">
+    <p>Support and bug reports: see the <a href="support.html">Support page</a>.</p>
+    <p>GitHub: <a href="https://github.com/junwen0521">github.com/junwen0521</a></p>
+  </section>
+</main>
+<footer>Jun Localization. Unity is a trademark of Unity Technologies. This site is not affiliated with Unity Technologies.</footer>
+</body>
+</html>

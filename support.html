@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support - Jun Localization</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Jun Localization</div>
+  <nav><a href="index.html">Home</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <h1>Support</h1>
+  <p class="lead">Help with CJK Font Fixer for Unity.</p>
+
+  <h2>Before you open an issue</h2>
+  <ul>
+    <li>Open <strong>Tools &gt; CJK Font Fixer &gt; Help</strong> for the recommended workflow and known limitations.</li>
+    <li>Read the <a href="img/CJK-Font-Fixer-Documentation.pdf">documentation (PDF)</a>.</li>
+    <li>Run <strong>Scan project</strong> (tab 2). The report lists every character that cannot be drawn and where it is used.</li>
+  </ul>
+
+  <h2>Common questions</h2>
+  <section class="card">
+    <p><strong>Text is still boxes after Fix CJK.</strong> Run Scan. If a character is marked "not in CJK font", the chosen font does not contain it. Use another CJK font or check the language.</p>
+    <p><strong>Japanese text shows Chinese glyph shapes.</strong> Set <strong>Main language</strong> to Japanese and press <em>Apply mode / order to TMP</em>.</p>
+    <p><strong>The font download fails.</strong> Download Noto Sans CJK yourself from the official Noto CJK repository and assign it in the profile.</p>
+    <p><strong>Which Unity versions?</strong> Tested on Windows with Unity 2022.3.62f3 (partly) and Unity 6 (6000.3, 6000.6). See the <a href="index.html">home page</a> table.</p>
+  </section>
+
+  <h2 id="contact">Contact</h2>
+  <section class="card">
+    <p>Support and bug reports: open an issue on <a href="https://github.com/junwen0521/cjk-tools/issues">GitHub Issues</a>.</p>
+    <p>Please include your Unity version, the TextMeshPro version, your operating system, and the exported scan report (.txt) if the problem is about missing characters.</p>
+  </section>
+</main>
+<footer>Jun Localization.</footer>
+</body>
+</html>
