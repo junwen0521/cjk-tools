@@ -18,6 +18,12 @@ jobs:
           for f in assets-b64/*.b64; do
             base64 -d "$f" > "img/$(basename "$f" .b64)"
           done
+          # files split into .b64.partNN pieces (large files)
+          for p in assets-b64/*.b64.part00; do
+            [ -e "$p" ] || continue
+            stem="${p%.part00}"
+            cat "$stem".part* | base64 -d > "img/$(basename "$stem" .b64)"
+          done
           md5sum img/*
       - name: Commit decoded files and remove base64 copies
         run: |
