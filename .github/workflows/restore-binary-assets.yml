@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'assets-b64/**'
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -15,6 +16,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p img
+          shopt -s nullglob
           for f in assets-b64/*.b64; do
             base64 -d "$f" > "img/$(basename "$f" .b64)"
           done
